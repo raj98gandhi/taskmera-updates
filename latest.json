@@ -1,9 +1,9 @@
 {
- "ver": "10.3",
- "notes": "- NEW 2 MOBILE",
- "date": "2026-12-19",
- "url": "https://github.com/raj98gandhi/taskmera-updates/releases/download/v10.3/taskmera_10.3.zip",
- "size": 15435616,
- "sha256": "74dd6a70adafdc9ddb543740826fbc3737ee8cab5bbecf95ff5a2d31beedab43",
- "sig": "VdkT1WgYtJaucUcGnRZJcQFZ1p2p6XBfiLVRyDd_iwitZwEvGcBpcwb33VsKTAuoJEsRe-fn0D6E3QXbvfaokiUJXp2VqDvZybzRXeJXEzfkdEx6TLEZj0HPxTLn2Mw55fxVMPPKGXraVzl7DUg7fuA8rDP8vm0zul7VeqtJfnzKkTpG_mUVF8muD7jB4oVygbnmtwmC-W973ESq8DFWK56DFGZVM8hcog93Is1frqdOv2T3WGoDFAiHC0iT6_0k"
+ "ver": "10.5",
+ "notes": "- Alerts start with the PC\n- Popup only for the person logged in\n- Full English, sender name on popup\n- Complaint type and category save correctly",
+ "date": "2026-12-29",
+ "url": "https://github.com/raj98gandhi/taskmera-updates/releases/download/v10.5/taskmera_10.5.zip",
+ "size": 15461436,
+ "sha256": "25b4ddfbdb079c84c79f1ea67b5ed912011947c2d8da25d720106b79ae7bc724",
+ "sig": "Zz2XMBKwKbgMkf47KxROxVxP-TWH24CLMYr6SRilyXFnHeiRRyexVVhKhl_Fwpbt8lt3mZX_uibfoLRStD_x0o0LW1Krjfp1laQJ1zzE8YDVlwa0M6PTPPNLZsmTbntaU9LVu9c_PlcvWF1oYu3K9M-xQMAKR3CeL2AF_CyBy-LCGK2_NkDqDkxJg0XMDLVEduZKKS-A6Mwls5OVymlOJbR52M09TOez_oIYAEyzNZQM8A3P7_MubBbGixHI1zpF"
 }
