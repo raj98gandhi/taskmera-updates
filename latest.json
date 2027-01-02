@@ -1,9 +1,9 @@
 {
- "ver": "10.5",
- "notes": "- Alerts start with the PC\n- Popup only for the person logged in\n- Full English, sender name on popup\n- Complaint type and category save correctly",
- "date": "2026-12-29",
- "url": "https://github.com/raj98gandhi/taskmera-updates/releases/download/v10.5/taskmera_10.5.zip",
- "size": 15461436,
- "sha256": "25b4ddfbdb079c84c79f1ea67b5ed912011947c2d8da25d720106b79ae7bc724",
- "sig": "Zz2XMBKwKbgMkf47KxROxVxP-TWH24CLMYr6SRilyXFnHeiRRyexVVhKhl_Fwpbt8lt3mZX_uibfoLRStD_x0o0LW1Krjfp1laQJ1zzE8YDVlwa0M6PTPPNLZsmTbntaU9LVu9c_PlcvWF1oYu3K9M-xQMAKR3CeL2AF_CyBy-LCGK2_NkDqDkxJg0XMDLVEduZKKS-A6Mwls5OVymlOJbR52M09TOez_oIYAEyzNZQM8A3P7_MubBbGixHI1zpF"
+ "ver": "10.6",
+ "notes": "- Trip: meter photo only at the fixed place\n- Km x rate = amount, with Admin approval\n- Monthly km report for each staff\n- Alerts start with the PC, full English popup",
+ "date": "2027-01-02",
+ "url": "https://github.com/raj98gandhi/taskmera-updates/releases/download/v10.6/taskmera_10.6.zip",
+ "size": 15487622,
+ "sha256": "0535bf1725a727491b840394eaf2e13652d21782c75f9c5c9e93bbf9c3783fb4",
+ "sig": "HnLJT_484N4XGYrkNoxrgGw-35HfRmiaxMIAEdglHzuHPFrqMMN9jadfuGfmUf0Z6vzEI-B9ASd04FgAImyIzyGjOhQfvuguSwHKVgh2re4xLZr0cszB3v4kiBQqb3wxGLPWMv29TYHQdaS1aP2Jm-jRk6paFyRnyrOAGApFFoaXPIldfQ4m9ffuwvn8BBkdlvxnaAv9mMVg3mk70CZCg7-0zcoMRI_N-u1SSx97b2Tiz_YuEVmIrH5r4BV5Wyop"
 }
